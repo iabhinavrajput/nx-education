@@ -1,0 +1,282 @@
+{
+    "language": "English",
+    "switchingLanguage": "Switching language...",
+    "screens": {
+        "help": {
+            "title": "Help",
+            "supportTitle": "Support",
+            "contactSupport": {
+                "title": "Contact Support",
+                "description": "Connect with us 24/7"
+            },
+            "chatWithMentor": {
+                "title": "Chat with Mentor",
+                "description": "Have questions? Our mentors are here to help."
+            }
+        },
+        "privacyPolicy": {
+            "content": "The Company may go for an exception in some cases when it is necessary to return payment made by the credit card, but only if the Client justifies the reason of doing this. The Client may submit a request to refund in case service not provided or not as described, the service received is not functioning appropriately. A refund is possible in case when the account had been deposited, but no trades were done and is made only on the credit card that was used for depositing.\n\nIn order to start the return process the Client shall submit a cancellation request by emailing to finance@nxgmarkets.com. A cancellation request shall contain the following information at least but not limited to:\n\n- Full name of the Client\n- Residential address\n- Contact e-mail and phone number(-s)\n- Trading account number(-s)\n- Initial payment amount, date of payment, used payment method (i.e. credit/debit cards)\n- Payment identification number (if any)\n- The reasons of the cancellation subject to the conditions stated below\n\nAll the information in a cancellation request submitted to the Company shall be identical to that originally submitted in the initial payment.\n\nAll received cancellation requests to be dealt with by the Company on the following terms and conditions:\n\n- All cancellation requests shall be for genuine and acceptable reasons, and those reasons shall be described in detail by the Client in the cancellation request\n- All cancellation requests shall be submitted within 7 days from the moment of the initial payment; the Company shall notify the Client in cases where it is not possible to process the cancellation request due to card scheme or payment institution rules\n- All cancellation requests shall be processed within 2 business days as per term set by the Client Agreement for claims related to non-trading operations or exceptionally more; the Company shall notify the Client in cases when additional time is required\n- All cancellation requests shall be reviewed only if the requested amount does not exceed initial payment amount and as well as free margin of trading account\n- Any charges deducted by the payment institution and also any loss or expense, if suffered or incurred by the Company due to adverse exchange rate fluctuation to be covered from the return amount"
+        },
+        "about": {
+            "welcome": "Welcome to NXG Markets",
+            "description": {
+                "part1": "a leading player in the Forex and CFD markets. As a reliable and principled trading platform, we are committed to establishing a user-friendly and conflict-free trading atmosphere. Since our establishment, we’ve dedicated ourselves to providing educational resources and a practical trading platform covering various assets, including forex, indices, commodities, and cryptocurrencies.",
+                "part2": "At NXG Markets, we prioritize our customer’s needs, offering comprehensive training, outstanding 24-hour customer service, top-tier trade execution, rapid withdrawal systems, and dedicated trading support and account management for traders of all experience levels. Join NXG Markets and enjoy our unwavering commitment to improving your trading journey."
+            }
+        },
+        "tnc": {
+            "content": {
+                "intro": "Welcome to NXG Markets (\"Platform\", \"we\", \"us\", or \"our\"). These Terms and Conditions (\"Terms\") govern your use of our website, services, and trading platform accessible at ",
+                "website": "www.nxgmarkets.com",
+                "termsAgree": "Please read these Terms carefully before using the Site or opening an account. By accessing or using NXG Markets, you agree to be bound by these Terms.",
+                "eligibility": "1. Eligibility",
+                "eligibilityContent": "To use NXG Markets, you must be at least 18 years old and have the legal capacity to enter into binding contracts. By registering, you represent and warrant that you meet these requirements.",
+                "accountRegistration": "2. Account Registration",
+                "accountContent": "You must open an account to access trading services. You agree to: Provide accurate and complete information; Maintain the confidentiality of your login credentials; Notify us immediately of any unauthorized access or security breach. You are solely responsible for all activity conducted through your account.",
+                "tradingServices": "3. Trading Services",
+                "tradingContent": "NXG Markets provides access to trading in financial instruments, which may include stocks, forex, commodities, indices, and cryptocurrencies (subject to availability and regulation). Risks: Trading involves significant risk. You may lose some or all of your capital. You acknowledge that you understand the risks and have the financial ability to bear them. NXG Markets does not provide financial advice or guarantees of profit.",
+                "feesAndCharges": "5. Fees and Charges",
+                "feesContent": "By using the Platform, you agree to pay all applicable fees and charges as outlined in our Fee Schedule, which may be updated from time to time.",
+                "privacyPolicy": "11. Privacy Policy",
+                "privacyContent": "Our use of your personal information is governed by our Privacy Policy, which is incorporated into these Terms by reference.",
+                "contactUs": "14. Contact Us",
+                "contactContent": "For any questions about these Terms, contact us at: Email: support@nxgmarkets.com Address: Nassima Tower, Dubai, UAE"
+            }
+        },
+        "webinarScreen": {
+            "version": "Version {{version}}",
+            "filters": {
+                "liveNow": "Live Now",
+                "upcoming": "Upcoming",
+                "recorded": "Recorded"
+            },
+            "joinNow": "Join Now",
+            "hostedBy": "Hosted by {{name}}",
+            "startsAt": "Starts at {{time}}",
+            "noData": "No webinars found"
+        },
+        "disclaimer": {
+            "intro": "Please read the following terms and conditions carefully before using the NX Education platform.",
+            "points": [
+                "All content provided is for educational purposes only and should not be considered financial advice.",
+                "Users must be at least 18 years old to register and participate.",
+                "NX Education reserves the right to modify content without prior notice.",
+                "Unauthorized reproduction or distribution of course material is prohibited.",
+                "Participation does not guarantee success in trading; users are responsible for their own financial decisions."
+            ]
+        },
+        "onboarding": {
+            "heading": "Learn. Trade. Grow.",
+            "description": "Learn Forex with expert sessions, guided lessons & smart tools",
+            "getStarted": "Get Started"
+        },
+        "home": {
+            "learningContinue": "Continue your learning with the latest webinars & tools",
+            "quickInsights": "Quick Insights",
+            "readBlogWatchRecording": "Watch recordings and read blogs & articles",
+            "forexToolAccess": "Forex Tool Access",
+            "forexSectionSubtitle": "FX tools at your fingertips",
+            "forexTools": {
+                "currencyConverter": "Currency Converter",
+                "fxCrossRates": "FX Cross Rates",
+                "pipCalculator": "Pip Calculator",
+                "forexMarketHours": "Forex Market Hours",
+                "profitCalculator": "Profit Calculator",
+                "marginRequirements": "Margin Requirements",
+                "overnightSwaps": "Overnight Swaps",
+                "positionSizeCalculator": "Position Size Calculator"
+            },
+            "viewMore": "View More",
+            "viewLess": "View Less"
+        },
+        "intro": {
+            "title": "Intro Screen",
+            "text": {
+                "introText": "This is the intro text in English",
+                "login": "Login",
+                "signup": "Sign Up"
+            }
+        },
+        "login": {
+            "title": "Login With",
+            "welcomeBack": "Welcome back to NX Education",
+            "forgotPassword": "Forgot Password?",
+            "login": "Login",
+            "noAccount": "Don't have an account?",
+            "signUp": "Sign Up",
+            "label": {
+                "email": "Email",
+                "password": "Password",
+                "rememberMe": "Remember Me"
+            },
+            "text": {
+                "emailAddress": "Email address",
+                "password": "Password",
+                "continue": "Continue"
+            }
+        },
+        "register": {
+            "signupWith": "Signup with",
+            "createFreeAccount": "Create your free account",
+            "firstName": "First Name",
+            "lastName": "Last Name",
+            "email": "Email",
+            "phone": "Phone Number",
+            "password": "Password",
+            "confirmPassword": "Confirm Password",
+            "firstNamePlaceholder": "John",
+            "lastNamePlaceholder": "Doe",
+            "emailPlaceholder": "john@example.com",
+            "phonePlaceholder": "+91",
+            "passwordPlaceholder": "Enter password",
+            "confirmPasswordPlaceholder": "Re-enter password",
+            "step": "Step {{number}}",
+            "proceed": "Proceed",
+            "register": "Register",
+            "alreadyHaveAccount": "Already have an account?",
+            "login": "Login",
+            "missingInfoTitle": "Missing Information",
+            "missingInfoName": "Please enter your first and last name.",
+            "missingInfoEmailPhone": "Please enter your email and phone number.",
+            "missingInfoPassword": "Please enter your password and confirm password.",
+            "passwordMismatch": "Your passwords do not match.",
+            "registrationSuccessTitle": "Registration Successful",
+            "registrationSuccessMessage": "You have successfully registered!",
+            "registrationErrorTitle": "Registration Failed",
+            "registrationErrorMessage": "An error occurred during registration."
+        },
+        "forgot": {
+            "title": "Forgot Password?",
+            "subtitle": "We’ll send the OTP as a SMS to your registered email address.",
+            "emailLabel": "Email",
+            "emailPlaceholder": "example@gmail.com",
+            "continue": "Continue",
+            "backToLogin": "Back to login",
+            "enterValidEmail": "Please enter a valid email."
+        },
+        "otp": {
+            "title": "Verify OTP",
+            "subtitle": "Enter the 6-digit code sent to your email address.",
+            "verify": "Verify",
+            "verifying": "Verifying...",
+            "validationError": "Please enter full OTP"
+        },
+        "resetPassword": {
+            "title": "Reset Password",
+            "newPassword": "New Password",
+            "confirmNewPassword": "Confirm New Password",
+            "confirm": "Confirm",
+            "backToLogin": "Back to login",
+            "fillAllFields": "Please fill in all fields.",
+            "passwordsNotMatch": "Passwords do not match.",
+            "success": "Success",
+            "error": "Error",
+            "somethingWentWrong": "Something went wrong."
+        }
+    },
+    "languageModal": {
+        "title": "Choose Language",
+        "english": "English",
+        "hindi": "Hindi",
+        "arabic": "Arabic",
+        "switchingLanguage": "Switching language..."
+    },
+    "gradientHeader": {
+        "myProfile": "My Profile",
+        "webinars": "Webinars",
+        "blogs": "Blogs",
+        "blog": "Blog",
+        "chatWithMentor": "Chat With Mentor",
+        "contactSupport": "Contact Support",
+        "notifications": "Notifications",
+        "about": "About NX Education",
+        "terms": "Terms and Conditions",
+        "privacy": "Privacy Policy",
+        "disclaimer": "Disclaimer"
+    },
+    "modals": {
+        "themeModal": {
+            "title": "Change Theme",
+            "light": "Light Mode",
+            "dark": "Dark Mode"
+        },
+        "logoutModal": {
+            "title": "Logout",
+            "message": "Are you sure you want to logout of the app?",
+            "logout": "Logout",
+            "cancel": "Not Now"
+        },
+        "deleteAccountModal": {
+            "title": "Delete Account",
+            "message": "Are you sure you want to delete your account permanently?",
+            "cancel": "Not Yet",
+            "delete": "Delete"
+        }
+    },
+    "gradientText": {
+        "upcomingWebinars": "Upcoming Webinars"
+    },
+    "recordingCard": {
+        "latestRecordings": "Watch Latest & Past Recordings",
+        "latestBlogs": "Our Latest Blogs & Articles"
+    },
+    "appInfo": {
+        "sectionTitle": "App Information",
+        "aboutUs": {
+            "title": "About Us",
+            "description": "Mission, team, and what NX Education stands for"
+        },
+        "terms": {
+            "title": "Terms & Conditions",
+            "description": "User agreement and usage guidelines"
+        },
+        "privacy": {
+            "title": "Privacy Policy",
+            "description": "How data is used and protected"
+        },
+        "disclaimer": {
+            "title": "Disclaimer",
+            "description": "See disclaimer"
+        }
+    },
+    "appSettings": {
+        "sectionTitle": "Account Settings",
+        "theme": {
+            "title": "Theme",
+            "description": "Change light and dark mode"
+        },
+        "language": {
+            "title": "Language",
+            "description": "Select your preferred language"
+        },
+        "logout": {
+            "title": "Logout",
+            "description": "Want to logout current session?"
+        },
+        "delete": {
+            "title": "Delete Account",
+            "description": "Permanently delete your account"
+        }
+    },
+    "tradeNow": {
+        "cards": [
+            {
+                "title": "Trade Now",
+                "description": "Your go-to platform for intraday trading.",
+                "buttonText": "Start Trading"
+            },
+            {
+                "title": "Demo Account",
+                "description": "Practice risk-free with virtual money.",
+                "buttonText": "Open Demo Account"
+            },
+            {
+                "title": "Real Account",
+                "description": "Trade with real funds and access live markets.",
+                "buttonText": "Open Real Account"
+            }
+        ]
+    },
+    "yourMessage": "Your Message",
+    "submit": "Submit"
+}

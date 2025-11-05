@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "696965570045",
+    "project_id": "nxeducation-35803",
+    "storage_bucket": "nxeducation-35803.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:696965570045:android:04ff6d607f597050060d94",
+        "android_client_info": {
+          "package_name": "com.nxeducation"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBW3ucGTqkaoOMF8Lyx9-rKMFHzQmYNezQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
